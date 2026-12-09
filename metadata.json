@@ -1,0 +1,6 @@
+{
+  "name": "Secure Multi-VPC & VPN Monitor",
+  "description": "Secure Multi-VPC Networking and Site-to-Site VPN Monitoring System Using AWS Transit Gateway",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
